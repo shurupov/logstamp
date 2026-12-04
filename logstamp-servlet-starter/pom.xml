@@ -5,7 +5,7 @@
 
   <groupId>io.github.shurupov.logstamp</groupId>
   <artifactId>logstamp-servlet-starter</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
   <name>logstamp-servlet-starter</name>
   <description>logstamp servlet</description>
 
@@ -57,7 +57,7 @@
     <dependency>
       <groupId>io.github.shurupov.logstamp</groupId>
       <artifactId>logstamp-core-starter</artifactId>
-      <version>1.0.0</version>
+      <version>1.0.1</version>
       <optional>true</optional>
     </dependency>
 
@@ -121,6 +121,13 @@
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-starter-test</artifactId>
       <version>${spring-boot.version}</version>
+      <scope>test</scope>
+    </dependency>
+
+    <dependency>
+      <groupId>org.instancio</groupId>
+      <artifactId>instancio-junit</artifactId>
+      <version>5.5.1</version>
       <scope>test</scope>
     </dependency>
 

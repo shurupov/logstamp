@@ -4,9 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 import org.apache.kafka.clients.consumer.ConsumerRecord;
 import org.apache.kafka.common.header.Header;
-import org.springframework.stereotype.Component;
 
-@Component
 public class KafkaConsumerStampExtractor implements StampExtractor<ConsumerRecord<Object, ?>> {
 
   @Override

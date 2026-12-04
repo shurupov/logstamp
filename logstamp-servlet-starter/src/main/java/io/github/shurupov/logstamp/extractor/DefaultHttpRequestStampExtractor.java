@@ -7,15 +7,11 @@ import java.util.Collections;
 import java.util.HashMap;
 import java.util.Map;
 import lombok.RequiredArgsConstructor;
-import org.springframework.beans.factory.annotation.Value;
-import org.springframework.stereotype.Component;
 import org.springframework.web.util.ContentCachingRequestWrapper;
 
-@Component
 @RequiredArgsConstructor
 public class DefaultHttpRequestStampExtractor implements HttpRequestStampExtractor {
 
-  @Value("${logstamp.http-header-name-prefix:x-stamp-}")
   private final String headerNamePrefix;
 
   @Override

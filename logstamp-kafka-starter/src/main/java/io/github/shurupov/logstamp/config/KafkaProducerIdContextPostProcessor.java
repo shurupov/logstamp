@@ -4,9 +4,7 @@ import io.github.shurupov.logstamp.interceptor.transmitter.KafkaStampTransmitter
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.config.BeanPostProcessor;
 import org.springframework.kafka.core.KafkaTemplate;
-import org.springframework.stereotype.Component;
 
-@Component
 @RequiredArgsConstructor
 public class KafkaProducerIdContextPostProcessor implements BeanPostProcessor {
 

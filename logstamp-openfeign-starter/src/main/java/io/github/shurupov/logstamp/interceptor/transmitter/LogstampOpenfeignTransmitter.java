@@ -7,14 +7,10 @@ import feign.RequestTemplate;
 import io.github.shurupov.logstamp.core.StampContext;
 import java.util.Map;
 import lombok.RequiredArgsConstructor;
-import org.springframework.beans.factory.annotation.Value;
-import org.springframework.stereotype.Component;
 
 @RequiredArgsConstructor
-@Component
 public class LogstampOpenfeignTransmitter implements RequestInterceptor {
 
-  @Value("${logstamp.http-header-name-prefix:x-stamp-}")
   private final String headerNamePrefix;
   private final StampContext stampContext;
 

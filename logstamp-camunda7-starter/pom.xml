@@ -7,7 +7,7 @@
 
   <groupId>io.github.shurupov.logstamp</groupId>
   <artifactId>logstamp-camunda7-starter</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
   <name>logstamp-camunda7-starter</name>
   <description>logstamp core</description>
 
@@ -70,7 +70,7 @@
     <dependency>
       <groupId>io.github.shurupov.logstamp</groupId>
       <artifactId>logstamp-core-starter</artifactId>
-      <version>1.0.0</version>
+      <version>1.0.1</version>
       <optional>true</optional>
     </dependency>
 
@@ -84,6 +84,27 @@
       <artifactId>lombok</artifactId>
       <version>1.18.38</version>
       <scope>provided</scope>
+    </dependency>
+
+    <dependency>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-starter</artifactId>
+      <version>${spring-boot.version}</version>
+      <scope>test</scope>
+    </dependency>
+
+    <dependency>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-starter-test</artifactId>
+      <version>${spring-boot.version}</version>
+      <scope>test</scope>
+    </dependency>
+
+    <dependency>
+      <groupId>org.instancio</groupId>
+      <artifactId>instancio-junit</artifactId>
+      <version>5.5.1</version>
+      <scope>test</scope>
     </dependency>
   </dependencies>
 
