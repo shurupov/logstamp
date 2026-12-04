@@ -1,6 +1,8 @@
 package io.github.shurupov.logstamp.app.controller;
 
+import io.github.shurupov.logstamp.app.service.TestAsyncService;
 import java.io.IOException;
+import lombok.RequiredArgsConstructor;
 import lombok.Value;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -12,12 +14,20 @@ import org.springframework.web.multipart.MultipartFile;
 
 @RestController
 @Slf4j
+@RequiredArgsConstructor
 public class TestAppController {
+
+  private final TestAsyncService testAsyncService;
 
   @GetMapping("/humans/{humanId}")
   public HumanResponse getHuman(@PathVariable("humanId") Long humanId) {
     log.info("Getting human humanId: {}", humanId);
     return new HumanResponse("Gagarin", "Yuri");
+  }
+
+  @GetMapping("/humans/{humanId}/async")
+  public void getHumanAsync(@PathVariable("humanId") Long humanId) {
+    testAsyncService.process(humanId);
   }
 
   @PostMapping("/humans")

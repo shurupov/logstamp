@@ -8,6 +8,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import ch.qos.logback.classic.Logger;
 import ch.qos.logback.classic.spi.ILoggingEvent;
 import ch.qos.logback.core.read.ListAppender;
+import io.github.shurupov.logstamp.app.TestApp;
 import io.github.shurupov.logstamp.app.controller.TestAppController;
 import java.nio.charset.StandardCharsets;
 import org.instancio.Instancio;
@@ -22,7 +23,7 @@ import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.test.web.servlet.MockMvc;
 
 @AutoConfigureMockMvc
-@SpringBootTest
+@SpringBootTest(classes = TestApp.class)
 public class ControllerTest {
 
   @Autowired
@@ -42,6 +43,11 @@ public class ControllerTest {
   void detachAppender() {
     Logger logger = (Logger) LoggerFactory.getLogger(TestAppController.class);
     logger.detachAppender(listAppender);
+  }
+
+  @Test
+  @DisplayName("Loads the application context")
+  void contextLoads() {
   }
 
   @Test

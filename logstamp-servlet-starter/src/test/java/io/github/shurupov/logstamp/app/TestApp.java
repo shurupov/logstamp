@@ -1,9 +1,11 @@
-package io.github.shurupov.logstamp;
+package io.github.shurupov.logstamp.app;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.scheduling.annotation.EnableAsync;
 
 @SpringBootApplication
+@EnableAsync
 public class TestApp {
 
   public static void main(String[] args) {
