@@ -27,7 +27,7 @@ Interceptors are of two types: `receivers` and `transmitters`. `Receiver` handle
 Package contains:
 - [StampContext](logstamp-core-starter/src/main/java/io/github/shurupov/logstamp/core/StampContext.java)
 - [StampExtractor](logstamp-core-starter/src/main/java/io/github/shurupov/logstamp/extractor/StampExtractor.java)
-- configuration class with `@ComponentScan` that adds package to scan it for beans for spring context
+- configuration class that declares beans with `@Bean` factory methods
 - adds previous configuration class to spring autoconfiguration imports. So the package makes the mechanism work.
 - [AddStampsAnnotationAspectReceiver](logstamp-core-starter/src/main/java/io/github/shurupov/logstamp/interceptor/receiver/AddStampsAnnotationAspectReceiver.java) that handles incoming object from method annotated with [@AddStamps](logstamp-core-starter/src/main/java/io/github/shurupov/logstamp/aspect/AddStamps.java)
 
@@ -37,7 +37,7 @@ To install add the following dependency to your project:
 <dependency>
   <groupId>io.github.shurupov.logstamp</groupId>
   <artifactId>logstamp-core-starter</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
 </dependency>
 ```
 
@@ -52,7 +52,7 @@ To install add the following dependency to your project:
 <dependency>
   <groupId>io.github.shurupov.logstamp</groupId>
   <artifactId>logstamp-openfeign-starter</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
 </dependency>
 ```
 
@@ -70,7 +70,7 @@ To install add the following dependency to your project:
 <dependency>
   <groupId>io.github.shurupov.logstamp</groupId>
   <artifactId>logstamp-servlet-starter</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
 </dependency>
 ```
 
@@ -88,7 +88,7 @@ To install add the following dependency to your project:
 <dependency>
   <groupId>io.github.shurupov.logstamp</groupId>
   <artifactId>logstamp-kafka-starter</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
 </dependency>
 ```
 
@@ -105,7 +105,7 @@ To install add the following dependency to your project:
 <dependency>
   <groupId>io.github.shurupov.logstamp</groupId>
   <artifactId>logstamp-camunda7-starter</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
 </dependency>
 ```
 

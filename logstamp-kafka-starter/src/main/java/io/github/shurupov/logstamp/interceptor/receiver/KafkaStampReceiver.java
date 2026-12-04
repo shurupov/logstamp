@@ -5,9 +5,7 @@ import lombok.RequiredArgsConstructor;
 import org.apache.kafka.clients.consumer.Consumer;
 import org.apache.kafka.clients.consumer.ConsumerRecord;
 import org.springframework.kafka.listener.RecordInterceptor;
-import org.springframework.stereotype.Component;
 
-@Component
 @RequiredArgsConstructor
 public class KafkaStampReceiver<K, V> implements RecordInterceptor<K, V> {
 

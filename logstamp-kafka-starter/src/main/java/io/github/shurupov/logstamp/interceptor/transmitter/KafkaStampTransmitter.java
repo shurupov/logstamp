@@ -7,9 +7,7 @@ import lombok.RequiredArgsConstructor;
 import org.apache.kafka.clients.producer.ProducerInterceptor;
 import org.apache.kafka.clients.producer.ProducerRecord;
 import org.apache.kafka.clients.producer.RecordMetadata;
-import org.springframework.stereotype.Component;
 
-@Component
 @RequiredArgsConstructor
 public class KafkaStampTransmitter<K, V> implements ProducerInterceptor<K, V> {
 

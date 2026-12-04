@@ -7,17 +7,13 @@ import java.util.Map;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.slf4j.MDC;
-import org.springframework.beans.factory.annotation.Value;
-import org.springframework.stereotype.Component;
 
-@Component
 @Slf4j
 @RequiredArgsConstructor
 public class StampContext {
 
   private static final String INITIATOR_FIELD_NAME = "initiator";
 
-  @Value("${logstamp.log-field-prefix:}")
   private final String stampLogFieldPrefix;
   private final ThreadLocal<Map<String, String>> context = new ThreadLocal<>();
   private final List<StampExtractor<?>> stampExtractors;
